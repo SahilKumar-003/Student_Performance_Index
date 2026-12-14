@@ -1,8 +1,9 @@
-NumPy:	Numerical operations
-Pandas:	Dataset handling
-Matplotlib:	Data visualization
-Seaborn: Statistical visualization
-Scikit-learn: Multiple Linear Regression and evaluation
-Joblib:	Saving and loading the model
-Streamlit: Web application
-Jupyter: Running the analysis notebook
+
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+joblib
+streamlit
+jupyter
