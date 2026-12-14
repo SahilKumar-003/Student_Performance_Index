@@ -195,6 +195,6 @@ Open `student_performance_analysis.ipynb` to explore the implementation.
 
 ---
 
-\<p align="center">
-&#x20; \*\*Thank you for visiting this project!\*\*
-\</p>
+<p align="center">
+  <strong>Thank you for visiting this project!</strong>
+</p>
