@@ -1,9 +1,15 @@
 # Student Performance Index Prediction
 
-\<p align="center">   \*\*Predicting Student Performance Using Machine Learning\*\* \</p>
+<p align="center">
+  <strong>Predicting Student Performance Using Machine Learning</strong>
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3.x-blue?logo=python](https://img.shields.io/badge/Python-3.x-blue?logo=python)" alt="Python">   \<img src="[https://img.shields.io/badge/Machine%20Learning-Regression-orange] (https://img.shields.io/badge/Machine%20Learning-Regression-orange)" alt="Machine Learning">   \<img src="[https://img.shields.io/badge/Model-Multiple%20Linear%20Regression-green](https://img.shields.io/badge/Model-Multiple%20Linear%20Regression-green)" alt="Model">   \<img src="[https://img.shields.io/badge/Framework-Streamlit-FF4B4B?logo=streamlit](https://img.shields.io/badge/Framework-Streamlit-FF4B4B?logo=streamlit)" alt="Streamlit"> \</p>
-
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.x-blue?logo=python" alt="Python">
+  <img src="https://img.shields.io/badge/Machine%20Learning-Regression-orange" alt="Machine Learning">
+  <img src="https://img.shields.io/badge/Model-Multiple%20Linear%20Regression-green" alt="Model">
+  <img src="https://img.shields.io/badge/Framework-Streamlit-FF4B4B?logo=streamlit" alt="Streamlit">
+</p>
 ## Project Overview
 
 The **Student Performance Index Prediction** project is a Machine Learning application developed to predict a student's Performance Index based on various academic and lifestyle-related factors.
